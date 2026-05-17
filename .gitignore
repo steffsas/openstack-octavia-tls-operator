@@ -1,0 +1,106 @@
+# ----------------------------
+# Go build artifacts
+# ----------------------------
+bin/
+dist/
+out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test binaries
+*.test
+
+# Coverage output
+coverage.out
+
+# ----------------------------
+# Kubebuilder / controller-gen generated files
+# ----------------------------
+config/crd/bases/
+config/rbac/role.yaml
+config/rbac/role_binding.yaml
+config/rbac/service_account.yaml
+config/manager/manager.yaml
+
+# generated manifests (if using make manifests)
+bundle/
+manifests/
+
+# ----------------------------
+# Operator SDK / deployment artifacts
+# ----------------------------
+deploy/
+release/
+
+# kustomize build output (optional, depending on workflow)
+kustomize/
+
+# ----------------------------
+# Kubernetes local env (kind/minikube)
+# ----------------------------
+.kube/
+*.kubeconfig
+
+# kind logs
+kind-logs/
+*.log
+
+# ----------------------------
+# IDE / editor
+# ----------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Go modules cache (optional local)
+# ----------------------------
+vendor/
+go.work
+go.work.sum
+
+# ----------------------------
+# Air / live reload tools (optional)
+# ----------------------------
+tmp/
+.air.toml
+
+# ----------------------------
+# Helm (if you later add charts)
+# ----------------------------
+charts/*/charts/
+charts/*/tmp/
+
+# ----------------------------
+# Debug / runtime artifacts
+# ----------------------------
+*.pid
+*.prof
+pprof.out
+
+# ----------------------------
+# Kubebuilder test environment
+# ----------------------------
+.env
+.envrc
+
+# ----------------------------
+# cert-manager / OpenStack local dev artifacts
+# ----------------------------
+certs/
+secrets/
+*.pem
+*.key
+*.crt

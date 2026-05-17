@@ -1,0 +1,3 @@
+# Openstack Ocatvia TLS Operator
+
+A Kubernetes operator that integrates cert-manager with OpenStack Barbican and OpenStack Octavia to automate TLS certificate distribution and rotation for OpenStack load balancers. The operator watches Kubernetes TLS secrets issued by e.g. cert-manager, synchronizes certificate material into Barbican, manages TLS containers/secrets, and updates Octavia listeners for automated load balancer TLS termination.
