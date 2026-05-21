@@ -8,4 +8,14 @@ layout:
 - go.kubebuilder.io/v4
 projectName: openstack-octavia-tls-operator
 repo: github.com/steffsas/openstack-octavia-tls-operator
+resources:
+- api:
+    crdVersion: v1
+    namespaced: true
+  controller: true
+  domain: openstackedge.io
+  group: sync
+  kind: OctaviaTLSPublication
+  path: github.com/steffsas/openstack-octavia-tls-operator/api/v1
+  version: v1
 version: "3"

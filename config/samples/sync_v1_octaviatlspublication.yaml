@@ -1,0 +1,9 @@
+apiVersion: sync.openstackedge.io/v1
+kind: OctaviaTLSPublication
+metadata:
+  labels:
+    app.kubernetes.io/name: openstack-octavia-tls-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: octaviatlspublication-sample
+spec:
+  # TODO(user): Add fields here
